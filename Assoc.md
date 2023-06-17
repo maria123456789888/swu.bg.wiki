@@ -1,5 +1,34 @@
-## Most files on Windows are associated with a specific program that is assigned to open the file by default. At times, remembering these associations can become confusing. You can remind yourself by entering the command `assoc` to display a full list of filename extensions and program associations.
+## Свързване на файлови разширения с програми с помощта на командата `assoc`
 
-You can also extend the command to change file associations. For example, `assoc .txt=` will change the file association for text files to whatever program you enter after the equal sign. The `assoc` command itself will reveal both the extension names and program names, which will help you properly use this command.
+В Windows повечето файлове са свързани с определена програма, която се задава като програма по подразбиране за отварянето им. Въпреки това, понякога може да се объркате с тези асоциации. За да се припомните кои разширения се свързват с кои програми, можете да използвате командата `assoc`, която ще ви покаже пълен списък с разширения на имена на файлове и асоциирани програми.
 
-In Windows 10, you can view a more user-friendly interface that also lets you change file type associations on the spot. Head to **Settings** (`Windows + I`) > **Apps** > **Default apps** > **Choose default app by file type**.
+За да видите списъка с асоциации, просто изпълнете следната команда в командния прозорец:
+
+```markdown
+assoc
+```
+
+Това ще ви покаже имената на разширенията и съответните им асоциирани програми.
+
+Можете да променяте асоциациите на файлове, като разширите командата `assoc` по следния начин:
+
+```markdown
+assoc .ext=програма
+```
+
+Заменете `.ext` с желаното разширение на файла, а `програма` с програмата, с която искате да асоциирате това разширение. Например, за да асоциирате `.txt` файлове с програмата Notepad, можете да използвате следната команда:
+
+```markdown
+assoc .txt=notepad.exe
+```
+
+Ако изпълните командата `assoc` без да посочите име на програма, тя ще ви покаже както имената на разширенията, така и имената на асоциираните програми, което ще ви помогне да използвате командата правилно.
+
+В Windows 10 има по-лесен за използване интерфейс, който ви позволява да променяте асоциациите на файловите типове незабавно. За да го използвате, следвайте тези стъпки:
+
+1. Отворете **Настройки** (натиснете `Windows + I`).
+2. Посетете раздела **Приложения**.
+3. Изберете **Приложения по подразбиране**.
+4. Кликнете върху **Избор на приложение по подразбиране според файловия тип**.
+
+Този интерфейс ви позволява лесно да управлявате асоциациите на файл
