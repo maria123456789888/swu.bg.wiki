@@ -1,4 +1,3 @@
-Sure! Here's an example of a sidebar for a GitHub Wiki page using Bootstrap 5:
 
 ```html
 <div class="container-fluid">
