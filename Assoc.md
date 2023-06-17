@@ -1,0 +1,5 @@
+## Most files on Windows are associated with a specific program that is assigned to open the file by default. At times, remembering these associations can become confusing. You can remind yourself by entering the command `assoc` to display a full list of filename extensions and program associations.
+
+You can also extend the command to change file associations. For example, `assoc .txt=` will change the file association for text files to whatever program you enter after the equal sign. The `assoc` command itself will reveal both the extension names and program names, which will help you properly use this command.
+
+In Windows 10, you can view a more user-friendly interface that also lets you change file type associations on the spot. Head to **Settings** (`Windows + I`) > **Apps** > **Default apps** > **Choose default app by file type**.
