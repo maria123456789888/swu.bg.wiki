@@ -1,4 +1,4 @@
-Sure! Here's a simple template you can use for your personal portfolio on GitHub Wiki:
+Certainly! Here's the template written in Markdown syntax for your personal portfolio on GitHub Wiki:
 
 ```markdown
 # [Your Name]'s Portfolio
@@ -29,10 +29,17 @@ List your notable projects here, providing a brief description and any relevant 
 
 Highlight your key skills and areas of expertise. You can categorize them into sections or create a bulleted list.
 
-- Programming Languages: [List programming languages]
-- Web Development: [List web development skills]
-- Data Analysis: [List data analysis skills]
-- Other Skills: [List any other relevant skills]
+### Programming Languages
+- [List programming languages]
+
+### Web Development
+- [List web development skills]
+
+### Data Analysis
+- [List data analysis skills]
+
+### Other Skills
+- [List any other relevant skills]
 
 ## Education
 
@@ -60,4 +67,4 @@ Include your contact information here, such as your email address, LinkedIn prof
 Feel free to customize this template according to your preferences and add more sections as needed. Good luck with your portfolio!
 ```
 
-You can copy this template and paste it into your GitHub Wiki, then replace the placeholder text with your own information, links, and descriptions.
+You can copy the Markdown code and paste it into your GitHub Wiki, then replace the placeholder text with your own information, links, and descriptions.
