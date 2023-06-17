@@ -66,5 +66,3 @@ Include your contact information here, such as your email address, LinkedIn prof
 
 Feel free to customize this template according to your preferences and add more sections as needed. Good luck with your portfolio!
 ```
-
-You can copy the Markdown code and paste it into your GitHub Wiki, then replace the placeholder text with your own information, links, and descriptions.
